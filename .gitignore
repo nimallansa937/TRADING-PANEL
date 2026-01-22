@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build outputs
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# Trading view assets (not needed for repo)
+trading veiv/
+
+# Media files
+*.mp4
+*.png
+*.jpg
+*.jpeg
+
+# Temp files
+compass_artifact_*.md
